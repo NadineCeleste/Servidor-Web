@@ -47,7 +47,8 @@ nav {
 }
 
 .nav-brand {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Lobster', serif;
+    font-family: 'DM Sans', Arial, sans-serif;
     font-size: 1rem;
     letter-spacing: 0.05em;
     color: var(--white);
@@ -107,7 +108,7 @@ nav ul a:hover { color: var(--white); }
     color: var(--white);
 }
 .hero h1 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'DM Sans', Arial, sans-serif;
     font-size: clamp(2.8rem, 6vw, 5rem);
     line-height: 1.1;
     margin-bottom: 1.2rem;
@@ -180,7 +181,7 @@ nav ul a:hover { color: var(--white); }
 }
 
 .feature-card h3 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'DM Sans', Arial, sans-serif;
     font-size: 1.2rem;
     margin-bottom: 0.5rem;
     color: var(--red2);
@@ -209,7 +210,7 @@ nav ul a:hover { color: var(--white); }
 }
 
 .cta-box h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'DM Sans', Arial, sans-serif;
     font-size: 2.4rem;
     margin: 1rem 0 0.75rem;
     color: var(--white);
@@ -283,7 +284,7 @@ footer {
 }
 
 .error-container h1 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'DM Sans', Arial, sans-serif;
     font-size: 7rem;
     color: var(--red);
     line-height: 1;
@@ -291,7 +292,7 @@ footer {
 }
 
 .error-container h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'DM Sans', Arial, sans-serif;
     font-size: 1.6rem;
     color: var(--text);
     margin-bottom: 1rem;
