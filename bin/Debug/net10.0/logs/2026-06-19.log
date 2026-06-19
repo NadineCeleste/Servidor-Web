@@ -357,3 +357,73 @@
 [17:52:01] [127.0.0.1] GET /script.js
 [17:53:17] Señal de detención recibida (Ctrl+C).
 [17:53:17] Servidor detenido.
+[18:10:04] Configuración cargada | Puerto: 8080 | Raíz: C:\Users\nadin\Downloads\ServidorWeb\servidorweb\bin\Debug\net10.0\wwwroot
+[18:10:04] Servidor escuchando en puerto 8080...
+[18:10:05] [127.0.0.1] POST /
+[18:10:05] [127.0.0.1] POST datos recibidos: {
+  "nombre": "juan",
+  "edad": 20
+}
+[18:10:06] [127.0.0.1] POST /
+[18:10:06] [127.0.0.1] POST datos recibidos: {
+  "nombre": "juan",
+  "edad": 20
+}
+[18:10:08] [127.0.0.1] POST /
+[18:10:08] [127.0.0.1] POST datos recibidos: {
+  "nombre": "juan",
+  "edad": 20
+}
+[18:10:15] [127.0.0.1] POST /
+[18:10:15] [127.0.0.1] POST datos recibidos: {
+  "nombre": "bl",
+  "edad": 20
+}
+[18:11:08] [127.0.0.1] GET /
+[18:11:08] [127.0.0.1] GET /styles.css
+[18:11:08] [127.0.0.1] GET /script.js
+[18:11:18] [127.0.0.1] GET /x
+[18:11:18] [127.0.0.1] 404 - Archivo no encontrado: /x
+[18:11:19] [127.0.0.1] GET /x
+[18:11:19] [127.0.0.1] 404 - Archivo no encontrado: /x
+[18:11:19] [127.0.0.1] GET /styles.css
+[18:11:21] [127.0.0.1] GET /
+[18:11:21] [127.0.0.1] GET /styles.css
+[18:11:21] [127.0.0.1] GET /script.js
+[18:12:23] [127.0.0.1] Request vacío o conexión cerrada.
+[18:18:00] [127.0.0.1] GET /
+[18:18:00] [127.0.0.1] GET /styles.css
+[18:18:00] [127.0.0.1] GET /script.js
+[18:18:03] [127.0.0.1] GET /
+[18:18:03] [127.0.0.1] GET /styles.css
+[18:18:03] [127.0.0.1] GET /script.js
+[18:19:06] [127.0.0.1] GET /
+[18:19:06] [127.0.0.1] GET /styles.css
+[18:19:06] [127.0.0.1] GET /script.js
+[18:19:47] Señal de detención recibida (Ctrl+C).
+[18:19:47] Servidor detenido.
+[18:19:53] Configuración cargada | Puerto: 8080 | Raíz: C:\Users\nadin\Downloads\ServidorWeb\servidorweb\bin\Debug\net10.0\wwwroot
+[18:19:53] Servidor escuchando en puerto 8080...
+[18:20:18] [127.0.0.1] GET /
+[18:20:18] [127.0.0.1] GET /styles.css
+[18:20:19] [127.0.0.1] GET /script.js
+[18:20:24] [127.0.0.1] GET /
+[18:20:24] [127.0.0.1] GET /styles.css
+[18:20:24] [127.0.0.1] GET /script.js
+[18:22:25] [127.0.0.1] GET /
+[18:22:25] [127.0.0.1] GET /styles.css
+[18:22:25] [127.0.0.1] GET /script.js
+[18:23:41] [127.0.0.1] GET /
+[18:23:41] [127.0.0.1] GET /styles.css
+[18:23:42] [127.0.0.1] GET /script.js
+[18:23:59] [127.0.0.1] GET /
+[18:23:59] [127.0.0.1] GET /styles.css
+[18:24:00] [127.0.0.1] GET /script.js
+[18:24:08] [127.0.0.1] GET /8
+[18:24:08] [127.0.0.1] 404 - Archivo no encontrado: /8
+[18:24:08] [127.0.0.1] GET /styles.css
+[18:24:14] [127.0.0.1] GET /
+[18:24:14] [127.0.0.1] GET /styles.css
+[18:24:15] [127.0.0.1] GET /script.js
+[18:32:30] Señal de detención recibida (Ctrl+C).
+[18:32:30] Servidor detenido.
