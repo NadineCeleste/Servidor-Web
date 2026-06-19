@@ -1,0 +1,320 @@
+*, *::before, *::after {
+     box-sizing: border-box; 
+     margin: 0; 
+     padding: 0; }
+
+:root {
+    --cream:  #FDF6EE;
+    --pink:   #F2C4CE;
+    --pink2:  #e78da1;
+    --red:    #C0392B;
+    --red2:   #8B1A1A;
+    --text:   #2D1B1B;
+    --muted:  #7A4F4F;
+    --white:  #FFFAF7;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.dots-bg {
+    position: fixed;
+    inset: 0;
+    background-image: 
+        linear-gradient(var(--pink2) 1px, transparent 1px),
+        linear-gradient(90deg, var(--pink2) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.25;
+    pointer-events: none;
+    z-index: 0;
+}
+
+header, main, footer, .ticker { position: relative; z-index: 1; }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 3rem;
+    background: var(--red2);
+    color: var(--white);
+}
+
+.nav-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    color: var(--white);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul a {
+    color: rgba(255,250,247,0.85);
+    text-decoration: none;
+    font-size: 0.9rem;
+    letter-spacing: 0.03em;
+    transition: color 0.2s;
+}
+
+nav ul a:hover { color: var(--white); }
+
+.hero {
+    background: var(--red2);
+    color: var(--white);
+    padding: 5rem 3rem 6rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0; right: 0;
+    height: 60px;
+    background: var(--cream);
+    clip-path: ellipse(55% 100% at 50% 100%);
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    padding: 0.4rem 1.2rem;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+    text-transform: lowercase;
+}
+
+.badge-pink {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: var(--pink);
+    color: var(--white);
+}
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    line-height: 1.1;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+}
+
+.hero h1 em {
+    font-style: italic;
+    color: #F9C6D0 ;
+}
+
+.hero-sub {
+    font-size: 1.1rem;
+    color: rgba(255,250,247,0.8);
+    max-width: 520px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.7;
+}
+
+.ticker {
+    background: var(--pink);
+    padding: 0.75rem 0;
+    overflow: hidden;
+    border-top: 2px solid var(--pink2);
+    border-bottom: 2px solid var(--pink2);
+}
+
+.ticker-inner {
+    display: flex;
+    gap: 2rem;
+    white-space: nowrap;
+    animation: ticker 18s linear infinite;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    color: var(--red2);
+    text-transform: lowercase;
+}
+
+@keyframes ticker {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 5rem auto 3rem;
+    padding: 0 2rem;
+}
+
+.feature-card {
+    background: var(--white);
+    border: 1.5px solid var(--pink);
+    border-radius: 16px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(192,57,43,0.12);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.feature-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--red2);
+}
+
+.feature-card p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.cta-section {
+    padding: 2rem 2rem 6rem;
+    display: flex;
+    justify-content: center;
+}
+
+.cta-box {
+    background: var(--red);
+    color: var(--white);
+    border-radius: 24px;
+    padding: 3.5rem 4rem;
+    text-align: center;
+    max-width: 560px;
+    width: 100%;
+}
+
+.cta-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    margin: 1rem 0 0.75rem;
+    color: var(--white);
+}
+
+.cta-box p {
+    color: rgba(255,250,247,0.8);
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--white);
+    color: var(--red2);
+    border: none;
+    padding: 0.85rem 2.2rem;
+    font-size: 0.95rem;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    border-radius: 100px;
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: transform 0.18s, background 0.18s;
+}
+
+.btn-primary:hover {
+    background: var(--pink);
+    transform: scale(1.04);
+}
+
+.response-msg {
+    margin-top: 1.2rem;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    padding: 0.6rem 1.4rem;
+    border-radius: 100px;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.hidden { display: none; }
+
+footer {
+    background: var(--red2);
+    color: rgba(255,250,247,0.6);
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+}
+
+/* ── 404 PAGE ── */
+.error-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.error-container {
+    background: var(--white);
+    border: 1.5px solid var(--pink);
+    border-radius: 24px;
+    padding: 4rem 3rem;
+    text-align: center;
+    max-width: 480px;
+}
+
+.error-container h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 7rem;
+    color: var(--red);
+    line-height: 1;
+    margin-bottom: 0.25rem;
+}
+
+.error-container h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--text);
+    margin-bottom: 1rem;
+}
+
+.error-container p {
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.btn-home {
+    display: inline-block;
+    background: var(--red);
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.85rem 2.2rem;
+    border-radius: 100px;
+    font-size: 0.95rem;
+    font-family: 'DM Sans', sans-serif;
+    transition: background 0.2s, transform 0.18s;
+}
+
+.btn-home:hover {
+    background: var(--red2);
+    transform: scale(1.04);
+}

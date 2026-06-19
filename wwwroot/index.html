@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Servidor Web Simple</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dots-bg"></div>
+
+    <header>
+        <nav>
+            <span class="nav-brand">✦ servidor web ✦</span>
+        </nav>
+        <div class="hero">
+            <div class="badge">✦ hecho con C# y sockets ✦</div>
+            <h1>Bienvenido a<br><em>mi Servidor Web</em></h1>
+            <p class="hero-sub">Un servidor web simple construido desde cero con sockets, HTML, JavaScript y CSS.</p>
+            <a href="#test" class="btn-primary">probar el servidor →</a>
+        </div>
+    </header>
+
+    <section class="ticker">
+        <div class="ticker-inner">
+            <span>servidor activo</span><span>✦</span>
+            <span>C# + sockets</span><span>✦</span>
+            <span>compresión gzip</span><span>✦</span>
+            <span>logs diarios</span><span>✦</span>
+            <span>concurrente</span><span>✦</span>
+            <span>servidor activo</span><span>✦</span>
+            <span>C# + sockets</span><span>✦</span>
+            <span>compresión gzip</span><span>✦</span>
+            <span>logs diarios</span><span>✦</span>
+            <span>concurrente</span><span>✦</span>
+        </div>
+    </section>
+
+    <main>
+        <section class="features" id="info">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Concurrente</h3>
+                <p>Atiende múltiples solicitudes al mismo tiempo sin límite.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📦</div>
+                <h3>Compresión</h3>
+                <p>Responde con gzip automáticamente si el cliente lo soporta.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📋</div>
+                <h3>Logs diarios</h3>
+                <p>Registra cada solicitud con IP y hora en archivos por día.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔌</div>
+                <h3>Solo sockets</h3>
+                <p>HTTP parseado a mano, sin frameworks ni librerías extra.</p>
+            </div>
+        </section>
+
+        <section class="cta-section" id="test">
+            <div class="cta-box">
+                <div class="badge badge-pink">✦ zona de pruebas ✦</div>
+                <h2>¿Funciona todo?</h2>
+                <p>Hacé click para probar que el servidor responde correctamente.</p>
+                <button id="myButton" class="btn-primary">probá el servidor →</button>
+                <div id="response-msg" class="response-msg hidden">¡El servidor respondió correctamente! ✓</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>✦ servidor web simple · hecho con C# y sockets ✦</p>
+         <p>✦ Creado por Nadine Celeste Nahuel ✦</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('myButton').addEventListener('click', function() {
+            const msg = document.getElementById('response-msg');
+            msg.classList.remove('hidden');
+            setTimeout(() => msg.classList.add('hidden'), 3000);
+        });
+    </script>
+</body>
+</html>
