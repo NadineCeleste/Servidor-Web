@@ -10,11 +10,11 @@ Proyecto final — Crear un servidor web simple
 
 Construido con C# y sockets, sin frameworks ni librerías adicionales
 
-📋 Descripción
+## 📋 Descripción
 
 Servidor web desarrollado desde cero en C# utilizando únicamente sockets (capa de transporte), parseando las solicitudes HTTP de forma manual, no se utilizaron frameworks web externos. Incluye una interfaz visual desarrollada en HTML, CSS y JavaScript
 
- 🎯 Objetivos
+ ## 🎯 Objetivos
 
 - Comprender el funcionamiento del protocolo HTTP a bajo nivel
 - Implementar un servidor web utilizando únicamente sockets de red
@@ -61,7 +61,7 @@ ServidorWeb/
     └── favicon.png       # Ícono del servidor
 ```
 
-⚙️ Configuración:
+## ⚙️ Configuración:
 El archivo config.json permite configurar el puerto y la carpeta raíz sin tocar el código:
 
 {
@@ -69,18 +69,19 @@ El archivo config.json permite configurar el puerto y la carpeta raíz sin tocar
   "carpetaRaiz": "wwwroot"
 }
 
-Ejecución: 
+##  Ejecución: 
 
-Requisitos
-.NET 10 SDK
+### Requisitos
+- .NET 10 SDK
 
-Pasos: 
-# Clonar el repositorio
+### Pasos: 
 
-# Entrar a la carpeta
+1. Clonar el repositorio
+
+2. Entrar a la carpeta
 cd ServidorWeb
 
-# Ejecutar
+3. Ejecutar
 dotnet run
 
 Luego abrí el navegador en:
