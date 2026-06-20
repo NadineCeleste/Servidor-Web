@@ -1,7 +1,7 @@
 using System.Text.Json;
 using ServidorWeb;
 
-// ── Leer configuración externa (requisitos 3 y 4) ──────────────────────────
+// ── Leer configuración externa (requisitos 3 y 4)
 string configPath = Path.Combine(AppContext.BaseDirectory, "config.json");
 
 if (!File.Exists(configPath))
@@ -26,12 +26,12 @@ if (!Directory.Exists(carpetaRaiz))
     return;
 }
 
-// ── Inicializar logger ──────────────────────────────────────────────────────
+// ── Inicializar logger 
 string logsDir = Path.Combine(AppContext.BaseDirectory, "logs");
 Logger.SetLogDirectory(logsDir);
 Logger.Log($"Configuración cargada | Puerto: {puerto} | Raíz: {carpetaRaiz}");
 
-// ── Iniciar servidor ────────────────────────────────────────────────────────
+// ── Iniciar servidor 
 var servidor = new HttpServer(puerto, carpetaRaiz);
 
 // Ctrl+C para detener limpiamente

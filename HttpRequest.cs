@@ -1,12 +1,9 @@
 namespace ServidorWeb;
 
-/// <summary>
-/// Parsea manualmente un request HTTP crudo leído del socket.
-/// </summary>
 public class HttpRequest
 {
     public string Metodo     { get; private set; } = "";
-    public string RutaRaw    { get; private set; } = "";   // /ruta?a=1&b=2
+    public string RutaRaw    { get; private set; } = "";
     public string Ruta       { get; private set; } = "";   // /ruta
     public string Version    { get; private set; } = "";
     public Dictionary<string, string> Headers     { get; } = new(StringComparer.OrdinalIgnoreCase);
@@ -15,10 +12,10 @@ public class HttpRequest
 
     private HttpRequest() { }
 
-    /// <summary>
+  
     /// Lee bytes del stream del socket y construye el HttpRequest.
     /// Retorna null si la conexión se cerró o el request estaba vacío.
-    /// </summary>
+   
     public static async Task<HttpRequest?> LeerAsync(Stream stream)
     {
         // --- 1. Leer headers (hasta \r\n\r\n) ---
@@ -44,7 +41,7 @@ public class HttpRequest
 
         string raw = System.Text.Encoding.UTF8.GetString(rawBytes.ToArray());
 
-        // --- 2. Separar head / body ---
+        
         int separadorIdx = raw.IndexOf("\r\n\r\n", StringComparison.Ordinal);
         string headSection = separadorIdx >= 0 ? raw[..separadorIdx] : raw;
         string bodySection = separadorIdx >= 0 ? raw[(separadorIdx + 4)..] : "";
@@ -52,7 +49,7 @@ public class HttpRequest
         string[] lineas = headSection.Split("\r\n");
         if (lineas.Length == 0) return null;
 
-        // --- 3. Request line ---
+        // 3. Request line (method, ruta, version) 
         string[] requestLine = lineas[0].Split(' ');
         if (requestLine.Length < 3) return null;
 
@@ -63,7 +60,7 @@ public class HttpRequest
             Version = requestLine[2]
         };
 
-        // --- 4. Separar ruta y query string ---
+        // 4. Separar ruta y query string 
         int qIdx = req.RutaRaw.IndexOf('?');
         if (qIdx >= 0)
         {
@@ -82,7 +79,7 @@ public class HttpRequest
             req.Ruta = req.RutaRaw;
         }
 
-        // --- 5. Headers ---
+        //  5. Headers 
         for (int i = 1; i < lineas.Length; i++)
         {
             int colon = lineas[i].IndexOf(':');
@@ -92,7 +89,7 @@ public class HttpRequest
             req.Headers[nombre] = valor;
         }
 
-        // --- 6. Body (POST) ---
+        //  6. Body (POST) ---
         if (req.Metodo == "POST" &&
             req.Headers.TryGetValue("Content-Length", out string? clStr) &&
             int.TryParse(clStr, out int contentLength) &&

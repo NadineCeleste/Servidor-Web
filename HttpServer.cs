@@ -3,11 +3,10 @@ using System.Net.Sockets;
 
 namespace ServidorWeb;
 
-/// <summary>
-/// Servidor HTTP basado en sockets (TcpListener usa Socket internamente).
-/// Acepta conexiones concurrentes sin límite mediante Task por conexión.
-/// Requisito 10: solo sockets, HTTP parseado a mano.
-/// </summary>
+
+
+/// Requisito 10: solo sockets, 
+
 public class HttpServer
 {
     private readonly int            _puerto;
@@ -30,7 +29,7 @@ public class HttpServer
         {
             try
             {
-                // AcceptTcpClientAsync es simplemente Accept sobre el socket subyacente
+                // AcceptTcpClientAsync es Accept sobre el socket subyacente
                 TcpClient cliente = await _listener.AcceptTcpClientAsync(ct);
 
                 // Cada conexión se maneja en su propia Task → concurrencia ilimitada (requisito 1)

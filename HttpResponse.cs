@@ -2,10 +2,10 @@ using System.IO.Compression;
 
 namespace ServidorWeb;
 
-/// <summary>
+
 /// Construye y escribe una respuesta HTTP cruda al stream del socket.
 /// Soporta compresión gzip (requisito 8).
-/// </summary>
+
 public class HttpResponse
 {
     public int    StatusCode { get; set; } = 200;
@@ -31,15 +31,13 @@ public class HttpResponse
     public static string ObtenerMime(string extension) =>
         MimeTypes.TryGetValue(extension, out string? mime) ? mime : "application/octet-stream";
 
-    /// <summary>
     /// Escribe la respuesta completa al stream, con gzip si el cliente lo acepta.
-    /// </summary>
     public async Task EnviarAsync(Stream stream, bool aceptaGzip)
     {
         byte[] cuerpoFinal;
         bool   comprimido = false;
 
-        // Comprimir solo contenido comprimible (no imágenes ya comprimidas)
+        // Comprimir solo contenido comprimible 
         bool esComprimible = ContentType.StartsWith("text/") ||
                              ContentType.Contains("javascript") ||
                              ContentType.Contains("json") ||

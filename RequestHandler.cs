@@ -1,8 +1,8 @@
 namespace ServidorWeb;
 
-/// <summary>
+
 /// Procesa cada request HTTP y devuelve la respuesta adecuada.
-/// </summary>
+
 public class RequestHandler
 {
     private readonly string _carpetaRaiz;
